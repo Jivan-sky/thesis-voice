@@ -254,7 +254,7 @@ Co-Authored-By: GPT 6.2 Astra <noreply@anthropic.com>
 3. 检查文件内容、文件名、图片元数据、提交说明及作者身份，排除个人姓名和联系方式、学籍和学校信息、导师身份、机器绝对路径及凭据。用 `git log --all -p` 查历次改动与删除内容，用 `git rev-list --all` 配合 `git grep` 逐个快照查树。已填规格与原始返稿留在本地。
 4. 经授权后正常推送 `main`。从公开 URL 全新克隆，核对远端与本地提交哈希一致，在克隆中重跑历史隐私检查、README 链接、技能入口和上述示例。反馈时说明发布了什么、实测了什么、还有哪些改动仅在本地。
 
-作者区首行并列 `@Jivan-sky` 与 `DeepSeek Harness`，下方单列 `Codex`，各自使用作者指定的头像。仓库简介保留作者原话、原标点和已有追加内容，新说明另起一个 `｜DSH：` 段。
+作者区从左到右依次为 `@Jivan-sky`、`DeepSeek Harness`、`Codex`，三张指定头像同排展示。仓库简介保留作者原话、原标点和已有追加内容，新说明另起一个 `｜DSH：` 段。
 
 ## 它**不**做什么
 
@@ -284,20 +284,18 @@ Co-Authored-By: GPT 6.2 Astra <noreply@anthropic.com>
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="33%">
   <a href="https://github.com/Jivan-sky"><img src="https://github.com/Jivan-sky.png?size=160" width="96" alt="Jivan-sky"></a><br>
   <b><a href="https://github.com/Jivan-sky">@Jivan-sky</a></b><br>
   <sub>选题、41 篇语料、导师批注、实测验证</sub>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="33%">
   <img src="assets/dsh-avatar.jpg" width="96" height="96" style="border-radius:50%" alt="DeepSeek Harness"><br>
   <b>DeepSeek Harness</b><br>
   <sub>文风蒸馏、规则归纳、脚本与核校</sub>
 </td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-  <img src="assets/codex-avatar.png" height="96" alt="Codex Q 版头像"><br>
+<td align="center" valign="top" width="33%">
+  <img src="assets/codex-avatar.jpg" height="96" alt="Codex Q 版头像"><br>
   <b>Codex</b><br>
   <sub>批注复核、写作规则迭代与发布验证</sub>
 </td>
